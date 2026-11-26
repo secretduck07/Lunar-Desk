@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+      img { width: 100%; height: 100%; object-fit: contain; user-select: none; -webkit-app-region: drag; }
+    </style>
+  </head>
+  <body>
+    <img id="g" />
+    <script>
+      document.getElementById('g').src = new URLSearchParams(location.search).get('src')
+    </script>
+  </body>
+</html>
